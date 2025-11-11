@@ -1,0 +1,244 @@
+.footer {
+  background: linear-gradient(135deg, #FFD700 0%, #FF8C00 100%);
+  color: #2D3748;
+  font-family: 'Cairo', sans-serif;
+  border-top: 3px solid #B8860B;
+  direction: rtl;
+}
+
+.footer-content {
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-top {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+.footer-brand {
+  text-align: right;
+}
+
+.brand-container {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.brand-logo {
+  width: 70px;
+  height: 70px;
+  background: linear-gradient(135deg, #FFD700 0%, #FF8C00 100%);
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  border: 2px solid #B8860B;
+}
+
+.brand-icon {
+  font-size: 24px;
+  font-weight: bold;
+  color: #2D3748;
+}
+
+.brand-title {
+  margin: 0 0 5px 0;
+  font-size: 1.5rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, #2D3748 0%, #4A5568 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.brand-subtitle {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #4A5568;
+  font-weight: 600;
+}
+
+.brand-description {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: #4A5568;
+  margin-bottom: 20px;
+}
+
+.footer-section {
+  text-align: right;
+}
+
+.section-title {
+  margin: 0 0 20px 0;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #2D3748;
+  border-right: 3px solid #B8860B;
+  padding-right: 15px;
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: flex-end;
+}
+
+.contact-text {
+  text-align: left;
+}
+
+.contact-text p {
+  margin: 0;
+}
+
+.contact-main {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #2D3748;
+}
+
+.contact-label {
+  font-size: 0.8rem;
+  color: #4A5568;
+}
+
+.contact-icon {
+  width: 40px;
+  height: 40px;
+  background: rgba(255,255,255,0.3);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #2D3748;
+  border: 1px solid #B8860B;
+}
+
+.quick-links {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.quick-link {
+  color: #4A5568;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  padding: 5px 0;
+}
+
+.quick-link:hover {
+  color: #2D3748;
+  transform: translateX(-5px);
+}
+
+.social-section {
+  text-align: center;
+  padding: 20px 0;
+  border-top: 1px solid rgba(255,255,255,0.3);
+  border-bottom: 1px solid rgba(255,255,255,0.3);
+  margin-bottom: 20px;
+}
+
+.social-title {
+  margin: 0 0 20px 0;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #2D3748;
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.social-link {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 80px;
+  height: 80px;
+  border-radius: 20px;
+  color: #FFF;
+  text-decoration: none;
+  font-size: 28px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  border: 2px solid rgba(255,255,255,0.3);
+}
+
+.social-link:hover {
+  transform: translateY(-5px) scale(1.1);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+}
+
+.social-name {
+  font-size: 0.75rem;
+  margin-top: 8px;
+  font-weight: 700;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.3);
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding-top: 20px;
+}
+
+.copyright {
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: #2D3748;
+  text-shadow: 0 1px 2px rgba(255,255,255,0.5);
+}
+
+.policy-links {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.policy-link {
+  color: #4A5568;
+  text-decoration: none;
+  font-size: 0.8rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  padding: 5px 10px;
+  border-radius: 8px;
+  background: rgba(255,255,255,0.2);
+}
+
+.policy-link:hover {
+  color: #2D3748;
+  background: rgba(255,255,255,0.4);
+}
+
+.footer-decoration {
+  height: 4px;
+  background: linear-gradient(90deg, transparent, #B8860B, transparent);
+  margin-top: 10px;
+}
